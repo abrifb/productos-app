@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos</title>
+
+    <style>
+        .form-producto {
+        margin-top: 15px;
+        }
+
+        .form-producto input {
+        margin-right: 5px;
+        }
+
+        .imagen-producto {
+        display: block;
+        margin-top: 15px;
+        width: 350px;
+        max-width: 150%;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Gestión de Productos</h1>
+
+    <button onclick="cargarProductos()">Lista De Articulos</button>
+    <button onclick="ordenarNombre()">Ordenar por nombre</button>
+    <button onclick="ordenarPrecio()">Ordenar por precio</button>
+
+    <ul id="lista"></ul>
+
+    <h2>Agregar nuevo producto</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre del producto" />
+    <input type="number" id="precio" placeholder="Precio" />
+    <button onclick="agregarProducto()">Agregar Nuevo Producto</button>
+
+    <br />
+
+    <img
+    src="./producto agregado.png"
+    alt="Producto agregado"
+    class="imagen-producto"
+    id="imgProductoAgregado"
+    style="display: none;"
+    />
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
